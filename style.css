@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    line-height: 1.6;
+   
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    background: #3e2723;
+    color: white;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin: 0 10px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.menu-toggle {
+    display: none;
+    cursor: pointer;
+}
+
+/* Hero */
+.hero {
+    height: 90vh;
+   background-image: url("homebg.jpeg");
+   background-size: cover;
+   background-repeat: no-repeat;
+    display: flex;
+    align-items: left;
+    justify-content: left;
+    color: white;
+    text-align: left;
+}
+
+.hero button {
+    padding: 10px 20px;
+    background: #ff9800;
+    border: none;
+    cursor: pointer;
+}
+
+/* Sections */
+section {
+    padding: 50px;
+    text-align: center;
+}
+
+.about{
+	padding: 120px 0;
+	backgroung: var(--light-pink-color);
+	align: right;
+	gap: 50px;
+	disply: flex;
+	justify-content: space-between;
+}
+.text{
+	align: right;
+	gap: 50px;
+	disply: flex;
+	justify-content: space-between;
+}
+/* Menu Grid */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+   background: black;
+}
+
+.item {
+    background: #d7ccc8;
+    padding: 20px;
+}
+
+/* Testimonials */
+.slider {
+    position: relative;
+   background: light-pink;
+}
+
+.slide {
+    display: none;
+   background: light-pink;
+}
+
+.slide.active {
+    display: block;
+   background: light-pink;
+}
+
+/* Contact */
+input, textarea {
+    width: 50%;
+    margin: 5px 0;
+    padding: 5px;
+    align: right;
+}
+
+/* Footer */
+footer {
+    background: #3e2723;
+    color: white;
+    padding: 10px;
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+    .nav-links {
+        display: none;
+        flex-direction: column;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .menu-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
